@@ -8,6 +8,7 @@ public class WelcomeController {
     @GetMapping("/Welcome")
     public String sayWelcome(){
         System.out.println("Hai Hello");
+        System.out.println("Hai Hello");
         return "Bismillah";
     }
 }
